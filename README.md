@@ -6,12 +6,12 @@ A hospital lets an AI research lab use patient-derived datasets. Patients consen
 
 ## Team
 
-| Role | Responsibility | Member |
-|---|---|---|
-| R1 | Fabric operator (network, chaincode) | Adem KOLLI |
-| R2 | Hedera developer (topic, publishing) | Amdjed MRAH |
-| R3 | Integrator and tester (link, checks) | Amdjed BOUZID |
-| R4 | Architect and report lead | Amar Abdeldjalil BOUAKAZ |
+| Role | Responsibility                       | Member                   |
+| ---- | ------------------------------------ | ------------------------ |
+| R1   | Fabric operator (network, chaincode) | Adem KOLLI               |
+| R2   | Hedera developer (topic, publishing) | Amdjed MRAH              |
+| R3   | Integrator and tester (link, checks) | Amdjed BOUZID            |
+| R4   | Architect and report lead            | Amar Abdeldjalil BOUAKAZ |
 
 ## What is in it
 
@@ -20,12 +20,12 @@ A hospital lets an AI research lab use patient-derived datasets. Patients consen
 - **Private data:** `hospitalCollection` (hospital only) and `hospitalLabCollection` (hospital and lab).
 - **Hedera:** testnet topic [0.0.12047021](https://hashscan.io/testnet/topic/0.0.12047021). Each message holds a Fabric transaction ID, a record ID and a salted hash.
 
-| Folder | Content |
-|---|---|
-| `chaincode/`, `collections_config.json` | smart contract and private collections |
-| `scripts/` | setup, demo, checks, tamper test |
-| `hedera/` | topic, publish, read and check scripts (R2), plus `link.js`, which publishes Fabric results |
-| `report/` | report (PDF and LaTeX source) |
+| Folder                                      | Content                                                                                       |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `chaincode/`, `collections_config.json` | smart contract and private collections                                                        |
+| `scripts/`                                | setup, demo, checks, tamper test                                                              |
+| `hedera/`                                 | topic, publish, read and check scripts (R2), plus `link.js`, which publishes Fabric results |
+| `report/`                                 | report (PDF and LaTeX source)                                                                 |
 
 ## Run it
 
@@ -45,7 +45,3 @@ Never commit `.env` or `proofs.json`.
 ## Tested
 
 1 January 2027, Debian 13, Fabric 3.1.6: demo, publishing, check (8 checked, 0 problems) and tamper test. `scripts/setup.sh` has not been run on a fresh laptop.
-
-## AI tools
-
-See section 8 of the report.
