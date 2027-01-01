@@ -1,0 +1,7 @@
+# secrets and local data: never commit these
+.env
+proofs.json
+handover.jsonl
+salts.jsonl
+messages.jsonl
+node_modules/
